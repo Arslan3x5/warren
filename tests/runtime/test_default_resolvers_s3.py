@@ -26,7 +26,7 @@ def test_s3_resolver_passes_endpoint_and_region(
     s3_client_calls: list[dict[str, object]],
 ) -> None:
     monkeypatch.setenv("S3_ENDPOINT_URL", "http://localhost:9000")
-    monkeypatch.setenv("S3_REGION", "us-east-1")
+    monkeypatch.setenv("S3_REGION", "eu-west-1")
 
     create_default_resolvers()
 
@@ -34,7 +34,7 @@ def test_s3_resolver_passes_endpoint_and_region(
         {
             "service_name": "s3",
             "endpoint_url": "http://localhost:9000",
-            "region_name": "us-east-1",
+            "region_name": "eu-west-1",
         }
     ]
 

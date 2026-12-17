@@ -376,11 +376,11 @@ boto3 client from two environment variables:
 | Variable | Purpose |
 | --- | --- |
 | `S3_ENDPOINT_URL` | Endpoint of the object storage, for example `http://localhost:9000` for MinIO or a provider-specific regional endpoint. Leave unset to use AWS S3. |
-| `S3_REGION` | Region used for request signing. Set the provider's region; a local MinIO accepts any value, such as `us-east-1`. |
+| `S3_REGION` | Region used for request signing. Set the provider's region; a local MinIO accepts any value, such as `eu-west-1`. |
 
 ```bash
 export S3_ENDPOINT_URL=http://localhost:9000
-export S3_REGION=us-east-1
+export S3_REGION=eu-west-1
 
 python -m runtime_scripts.start_worker \
     --pipeline-spec ./my_pipeline \
